@@ -2,7 +2,9 @@
 
 ![Gameplay](Screenshots/gameplay.png)
 
+
 ### Gameplay
+
 
 ![Gameplay](Screenshots/gameplay2.png)
 
@@ -40,7 +42,7 @@ The game features collectible pellets, power pellets, enemy ghosts, sound effect
 
 ## Credits
 
-# TheWannabeCoder92
+## TheWannabeCoder92
 
 https://github.com/TheWannabeCoder92/pacman-turtle-python
 
